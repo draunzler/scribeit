@@ -1,0 +1,10 @@
+torch
+transformers
+librosa
+soundfile
+pyannote.audio
+numpy
+flask
+flask-cors
+werkzeug 
+python-dotenv
